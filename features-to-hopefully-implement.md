@@ -7,7 +7,7 @@
     - idk maybe a remake of the offset plot that sounds difficult
 - ScreenSelectMusic maybe
     - suggest warnings on various files for problems such as loud volume or epilepsy and taking breaks
-    - *maybe* stretch musicwheel (stretching it is not great)
+    - ~~*maybe* stretch musicwheel (stretching it is not great)~~
 
 have somewhat the same features as sl but no bloating
 
