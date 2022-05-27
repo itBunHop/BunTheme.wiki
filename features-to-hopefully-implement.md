@@ -2,7 +2,7 @@
 - better ScreenOptions base
     - judgment fonts (i guess)
     - rate mods from 0.1x to 4.0x
-- ScreenGameplayinterface for non mods
+- ~~ScreenGameplayinterface for non mods~~
 - ScreenEvaluationStage refurbish
     - idk maybe a remake of the offset plot that sounds difficult
 - ScreenSelectMusic maybe
